@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background: #1e293b;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2.3em;
+  color: #38bdf8;
+}
+
+header p {
+  font-size: 1.1em;
+  margin-top: 8px;
+}
+
+section {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h2 {
+  color: #38bdf8;
+  border-bottom: 2px solid #38bdf8;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+}
+
+#skills ul li {
+  background: #1e293b;
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+}
+
+.project-card a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+#contact ul li {
+  margin-bottom: 8px;
+}
+
+#contact a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+  font-size: 0.9em;
+}
