@@ -12,7 +12,7 @@ Bem-vindo(a) ao meu portfólio! Sou apaixonada por resolver problemas através d
 Além dos estudos na **UniCesumar (ADS)**, desenvolvo soluções reais como:
 * **Sistema de Monitoramento:** Lógica para rastreamento de dados.
 * **Conversor de Moedas:** Aplicação de lógica de programação e consumo de dados.
-* **Sistema de Lanchonete:** Prática de CRUD e regras de negócio.
+* 🍔 **[Sistema de Lanchonete (Java Backend)](https://github.com/LEA541/lanchonete-java-backend)**: Desenvolvimento da lógica de pedidos e gerenciamento de produtos usando Java e POO.
 
 ---
 📫 **Vamos nos conectar?** [Meu LinkedIn](https://www.linkedin.com/in/leanes-lima-do-nascimento-63101b376)
